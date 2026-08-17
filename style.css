@@ -1,0 +1,150 @@
+html, body{
+    height: 100%; 
+    margin: 0; 
+    color: #777; 
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a{
+    color: #b8860b; 
+}
+
+.topbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #111;
+    color: #fff;
+    padding: 14px 30px;
+    box-sizing: border-box;
+    letter-spacing: 2px;
+    z-index: 10;
+}
+.topbar a{
+    color: #fff;
+    text-decoration: none;
+}
+
+
+.parallax1, .parallax2, .parallax3, .parallax4, .parallax5, .parallax6{
+    height: 100%; 
+    opacity: 0.65; 
+    background-attachment: fixed; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+    position: relative; 
+}
+
+.parallax1{ background-image: url(https://upload.wikimedia.org/wikipedia/commons/8/80/Hellfest2017Sabaton_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original); }
+.parallax2{ background-image: url(https://upload.wikimedia.org/wikipedia/commons/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original); }
+.parallax3{ background-image: url(https://upload.wikimedia.org/wikipedia/commons/f/fe/Bundesarchiv_Bild_193-04-1-26%2C_Schlachtschiff_Bismarck.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original); }
+.parallax4{ background-image: url(https://upload.wikimedia.org/wikipedia/commons/1/1f/Sack_of_Rome_of_1527_by_Johannes_Lingelbach_17th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original); }
+.parallax5{ background-image: url(https://upload.wikimedia.org/wikipedia/commons/2/21/6th_Panzer_Div_1940_HU111379.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original); }
+.parallax6{ background-image: url(https://upload.wikimedia.org/wikipedia/commons/9/95/Je%C5%BAd%C5%BAcy_w_strojach_husarii_podczas_defilady_w_czasie_%C5%9Bwi%C4%99ta_Tysi%C4%85clecia_Pa%C5%84stwa_Polskiego.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original); }
+
+
+.caption{
+    position: absolute;
+    left: 0; 
+    top: 50%; 
+    width: 100%;
+    text-align: center;
+    color: #000;
+}
+
+.caption span.border{ 
+    background-color: #111;
+    color: #fff;
+    padding: 18px; 
+    font-size: 25px; 
+    letter-spacing: 10px; 
+}
+
+.box1{
+    color: #777;
+    background-color: white;
+    text-align: justify;
+    padding: 50px 80px;
+}
+.box1 h3{
+    text-align: center;
+    color: #333;
+}
+.box1 a{
+    font-weight: bold;
+}
+
+.box2{
+    color: white;
+    background-color: #5f5454;
+    text-align: justify;
+    padding: 50px 80px;
+}
+.box2 h3{
+    text-align: center;
+    color: #fff;
+}
+.box2 a{
+    color: #ffd479;
+    font-weight: bold;
+}
+
+footer{
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+}
+footer a{
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    letter-spacing: 1px;
+}
+footer a:hover{
+    color: #b8860b;
+}
+footer p{
+    margin-top: 20px;
+    color: #999;
+    font-size: 13px;
+}
+
+.page{
+    padding: 120px 80px 60px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.page h1{
+    color: #333;
+}
+.page a.voltar{
+    display: inline-block;
+    margin-top: 20px;
+    color: #777;
+    border: 1px solid #ccc;
+    padding: 8px 16px;
+    text-decoration: none;
+}
+.page a.voltar:hover{
+    color: #b8860b;
+    border-color: #b8860b;
+}
+.endereco-box{
+    background-color: #f2f2f2;
+    padding: 20px;
+    margin-top: 20px;
+    border-left: 4px solid #b8860b;
+}
+.mapa{
+    margin-top: 20px;
+}
+.mapa iframe{
+    width: 100%;
+    height: 350px;
+    border: 0;
+}
+
+
